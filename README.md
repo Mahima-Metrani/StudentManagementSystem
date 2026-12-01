@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # StudentHub — Student Mark Management System
 
 A Spring Boot 3.3.5 + Java 17 application with a responsive Charcoal & Electric Blue dashboard.
@@ -82,3 +83,6 @@ Example request body:
 ## Important
 
 The browser dashboard loads Bootstrap, Bootstrap Icons and Chart.js from public CDNs, so those visual libraries require an internet connection in the browser. The Spring Boot application and database run locally. Build execution could not be verified in the generation environment because Maven is not installed there; import with Maven in Eclipse or run `mvn spring-boot:run` on your computer.
+=======
+# StudentManagementSystem
+>>>>>>> 9f05a079b43eed7ba327d76d0403d691d480c12d
