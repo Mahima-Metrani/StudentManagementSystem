@@ -33,3 +33,70 @@ out put:
 
 
 
+
+
+
+<img width="1281" height="917" alt="Screenshot 2026-12-02 220226" src="https://github.com/user-attachments/assets/db1caf51-3bf5-4094-b437-be0eac74dbf9" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="1602" height="873" alt="Screenshot 2026-12-03 103319" src="https://github.com/user-attachments/assets/9786ed8d-802d-4a55-b761-9746fe5248e4" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="1843" height="878" alt="Screenshot 2026-12-03 103409" src="https://github.com/user-attachments/assets/d57b3050-6bcd-4c06-b991-8c47ce3ddfe2" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="1372" height="712" alt="seeee" src="https://github.com/user-attachments/assets/60e08562-84d8-4293-be12-ef4cb0d73cd0" />
+
+
+
+
+
+
+
