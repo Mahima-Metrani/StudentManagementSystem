@@ -92,7 +92,6 @@ out put:
 
 
 
-<img width="1372" height="712" alt="seeee" src="https://github.com/user-attachments/assets/60e08562-84d8-4293-be12-ef4cb0d73cd0" />
 
 
 
