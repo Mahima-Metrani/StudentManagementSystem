@@ -2,8 +2,6 @@
 
 Live demo:https://studentmarksmanegment-production.up.railway.app/
 
-
-
 out put:
 
 
